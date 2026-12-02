@@ -1,0 +1,101 @@
+LOS PROMPTS DE «8 ESTILOS DE ANIMACIÓN QUE NO PARECEN IA» (@soydiegoosorio)
+CÓMO USARLOS: con el primero haces la imagen y con el segundo le das movimiento. Puedes hacerlo tú en higgsfield.ai o pedírselo a Claude (prompt principal).
+PARA SALIR TÚ: sube 3 fotos tuyas como referencia y cambia «rectangular glasses, short dark hair and a trimmed dark beard» por cómo eres tú.
+Si eres mujer, cambia man, he y his por woman, she y her.
+COSTO: imagen con GPT Image 2.6 (high, 2k) = 2 créditos. Animación de 5 s con Kling 4.0 Flash (720p) = 7,5 créditos. Los 8 estilos = 76 créditos.
+
+==============================================================================
+PROMPT PRINCIPAL (para Claude)
+==============================================================================
+
+Quiero salir yo como personaje animado en 8 estilos. En esta carpeta están mis 3 fotos (de frente, de medio lado y de cuerpo entero) y el archivo estilos-prompts.txt. Hazlo así y muéstrame cada resultado: 1) Mira mis fotos y cambia en los prompts la descripción de la persona (pelo, gafas, barba) por la mía. 2) Antes de generar dime cuántos créditos va a costar y espera mi OK. 3) Con Higgsfield genera las 8 imágenes con GPT Image 2.6 (gpt_image_2_6, calidad high, 2k, 1:1) y mis 3 fotos como referencia. 4) Muéstramelas todas juntas. Si alguna no se parece a mí, repítela. 5) Cuando te diga que sí, anima cada una 5 segundos con Kling 4.0 Flash (kling_4_0_flash, image-to-video, 720p): la imagen es el primer cuadro y el texto es el prompt de movimiento de ese estilo. 6) Al final dime cuánto costó todo.
+
+==============================================================================
+PARA CONECTAR HIGGSFIELD (para Claude)
+==============================================================================
+
+Instala el CLI de Higgsfield con "npm install -g @higgsfield/cli" y ayúdame a iniciar sesión con "higgsfield auth login". Si falta Node.js, instálalo primero.
+
+==============================================================================
+1. ILUSTRACIÓN EXPRESIONISTA
+==============================================================================
+
+IMAGEN (GPT Image 2.6):
+German expressionist illustration: exaggerated angular shapes, crooked buildings, strong red, deep blue and ochre colors, harsh graphic shadows, rough ink texture. The man in this image is exactly the man from the reference photos: the same face, the same rectangular glasses, short dark hair and a trimmed dark beard, so he is clearly recognizable. He walks down a crooked cobblestone street at night in a long dark coat, a street lamp casting sharp shadows. He is the main character and is clearly visible. No text, no letters, no logos, no watermark.
+
+MOVIMIENTO (Kling 4.0 Flash, con la imagen como primer cuadro):
+He walks forward along the crooked street toward the camera, his coat swaying, the street lamp flickers; slow camera push-in. Keep the expressionist illustration style.
+
+==============================================================================
+2. FANTASÍA SCI-FI
+==============================================================================
+
+IMAGEN (GPT Image 2.6):
+Sci-fi fantasy digital art: an imaginary alien world with floating rock islands, giant planets in a violet sky, strange glowing creatures and atmospheric light. The man in this image is exactly the man from the reference photos: the same face, the same rectangular glasses, short dark hair and a trimmed dark beard, so he is clearly recognizable. He stands on the edge of a cliff in an explorer suit, looking at the planets while glowing creatures fly past. He is the main character and is clearly visible. No text, no letters, no logos, no watermark.
+
+MOVIMIENTO (Kling 4.0 Flash, con la imagen como primer cuadro):
+Glowing creatures fly past him and the planets drift slowly, his suit moves in the wind; the camera slowly orbits around him. Keep the painted sci-fi fantasy style.
+
+==============================================================================
+3. ANIMACIÓN CLÁSICA
+==============================================================================
+
+IMAGEN (GPT Image 2.6):
+Classic hand-drawn cel animation look, like a 1990s animated feature film: clean outlines, flat colors, simple cel shadows, painted background. The man in this image is exactly the man from the reference photos: the same face, the same rectangular glasses, short dark hair and a trimmed dark beard, so he is clearly recognizable. He rides a bicycle down a sunny seaside street with white houses and the blue sea behind him. He is the main character and is clearly visible. No text, no letters, no logos, no watermark.
+
+MOVIMIENTO (Kling 4.0 Flash, con la imagen como primer cuadro):
+He rides the bicycle along the seaside street, his shirt moving in the breeze; the camera tracks alongside him. Keep the hand-drawn cel animation style with flat colors.
+
+==============================================================================
+4. PUNK PSICODÉLICO
+==============================================================================
+
+IMAGEN (GPT Image 2.6):
+Psychedelic punk poster art: acid neon pink, toxic green and yellow, melting warped shapes, halftone texture, paint drips and small skulls. The man in this image is exactly the man from the reference photos: the same face, the same rectangular glasses, short dark hair and a trimmed dark beard, so he is clearly recognizable. He screams into a microphone wearing a studded leather jacket full of pins, with spiky neon green hair. He is the main character and is clearly visible. No text, no letters, no logos, no watermark.
+
+MOVIMIENTO (Kling 4.0 Flash, con la imagen como primer cuadro):
+He screams into the microphone and shakes his head to the music, the neon colors pulse and the shapes warp; slight camera shake. Keep the psychedelic punk poster style.
+
+==============================================================================
+5. POP ART + ANIME
+==============================================================================
+
+IMAGEN (GPT Image 2.6):
+Pop art mixed with anime: a bold anime-style drawing with Ben-Day halftone dots, thick black outlines and punchy red, yellow and blue colors. The man in this image is exactly the man from the reference photos: the same face, the same rectangular glasses, short dark hair and a trimmed dark beard, so he is clearly recognizable. He winks and points at the viewer with a confident smile, comic burst shapes behind him. He is the main character and is clearly visible. No text, no letters, no logos, no watermark.
+
+MOVIMIENTO (Kling 4.0 Flash, con la imagen como primer cuadro):
+He winks and points at the camera with a confident smile, the halftone dots and comic shapes pulse; quick camera zoom-in. Keep the pop art anime style.
+
+==============================================================================
+6. RETRO SCI-FI
+==============================================================================
+
+IMAGEN (GPT Image 2.6):
+1980s retro sci-fi illustration, the future as people imagined it in the 80s: airbrushed chrome, rounded retro consoles, warm orange and teal palette, film grain. The man in this image is exactly the man from the reference photos: the same face, the same rectangular glasses, short dark hair and a trimmed dark beard, so he is clearly recognizable. He sits in a retro spaceship cabin in a vintage astronaut suit, a ringed planet in the round window behind him. He is the main character and is clearly visible. No text, no letters, no logos, no watermark.
+
+MOVIMIENTO (Kling 4.0 Flash, con la imagen como primer cuadro):
+He turns his head to look out of the round window at the ringed planet, the console lights blink; slow camera pan. Keep the 80s retro sci-fi illustration style.
+
+==============================================================================
+7. CÓMIC + ANIME
+==============================================================================
+
+IMAGEN (GPT Image 2.6):
+Comic book art mixed with anime: strong inked lines, a super dramatic pose, graphic black shadows and speed lines, dark red background. The man in this image is exactly the man from the reference photos: the same face, the same rectangular glasses, short dark hair and a trimmed dark beard, so he is clearly recognizable. He swings a glowing katana in a dramatic action pose, his long coat flying. He is the main character and is clearly visible. No text, no letters, no logos, no watermark.
+
+MOVIMIENTO (Kling 4.0 Flash, con la imagen como primer cuadro):
+He swings the glowing katana in one dramatic slash, speed lines streak past; the camera whips around him. Keep the inked comic and anime style.
+
+==============================================================================
+8. PINTURA DIGITAL ESTILIZADA
+==============================================================================
+
+IMAGEN (GPT Image 2.6):
+Stylized digital painting with clearly visible brush strokes, painterly textures and a glowing golden sunset over the sea. The man in this image is exactly the man from the reference photos: the same face, the same rectangular glasses, short dark hair and a trimmed dark beard, so he is clearly recognizable. He sits on a wooden dock holding a fishing rod at sunset, waves sparkling in the light. He is the main character and is clearly visible. No text, no letters, no logos, no watermark.
+
+MOVIMIENTO (Kling 4.0 Flash, con la imagen como primer cuadro):
+He casts the fishing line, the sea sparkles and gentle waves move under the sunset; slow camera push-in. Keep the visible brush strokes of the digital painting.
+
+Ejemplos de comando (Claude los arma solo):
+higgsfield generate create gpt_image_2_6 --prompt "<prompt de la imagen>" --image-references foto1.png --image-references foto2.png --image-references foto3.png --aspect_ratio 1:1 --quality high --resolution 2k --wait
+higgsfield generate create kling_4_0_flash --mode image-to-video --start-image estilo1.png --prompt "<prompt del movimiento>" --duration 5 --resolution 720p --aspect_ratio auto --wait
